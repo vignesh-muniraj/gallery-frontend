@@ -1,0 +1,135 @@
+/* ===== Global ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+button {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #4caf50;
+  color: white;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* ===== Navbar ===== */
+nav {
+  padding: 1rem;
+  background-color: #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h3 {
+  margin: 0;
+  cursor: pointer;
+}
+
+nav button {
+  margin-left: 0.5rem;
+}
+
+/* ===== SearchBar ===== */
+.search-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.search-bar input {
+  flex: 1;
+}
+
+.search-bar button {
+  background-color: #2196f3;
+}
+
+.search-bar button:hover {
+  background-color: #1976d2;
+}
+
+/* ===== ImageCard ===== */
+.image-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.5rem;
+  margin: 0.5rem;
+  width: 250px;
+  text-align: center;
+  background-color: white;
+  transition: box-shadow 0.3s;
+}
+
+.image-card:hover {
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.image-card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.image-card h4 {
+  margin: 0.5rem 0 0.2rem;
+}
+
+.image-card p {
+  margin: 0.2rem 0;
+}
+
+.image-card button {
+  margin-top: 0.5rem;
+  background-color: #f44336;
+}
+
+.image-card button:hover {
+  background-color: #d32f2f;
+}
+
+/* ===== Auth Pages ===== */
+.auth-container {
+  margin: 2rem auto;
+  max-width: 400px;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.auth-container input {
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+.auth-container button {
+  width: 100%;
+  margin-top: 1rem;
+  background-color: #2196f3;
+}
+
+.auth-container button:hover {
+  background-color: #1976d2;
+}
+
+/* ===== Gallery Container ===== */
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1rem;
+}
